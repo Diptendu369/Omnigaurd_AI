@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "730841730494",
+    "project_id": "omnigaurd-ai",
+    "storage_bucket": "omnigaurd-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730841730494:android:c2a57740cf880aaaccfdef",
+        "android_client_info": {
+          "package_name": "com.example.staff_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXa7PrWsWSrgw4HLAfFBbvMh-_oQG2OtY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730841730494:android:7d37782d1b970226ccfdef",
+        "android_client_info": {
+          "package_name": "com.example.staffapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXa7PrWsWSrgw4HLAfFBbvMh-_oQG2OtY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
